@@ -54,11 +54,17 @@ Who it's for: solo creators who publish shorts regularly, and video editors who 
 
 ## Demo
 
-(Video 1: from raw footage to finished MP4, 30 to 60 seconds)
-(Video 2: the finished short)
-(Image 1: the timeline opened in Premiere Pro)
-(Image 2: self-check results)
-(Image 3: before and after dropping a retake)
+The finished short (27.8 seconds, sound on). Click the image to open the MP4.
+
+[![The finished short](images/02-finished-short-poster.jpg)](images/02-finished-short.mp4)
+
+Self-check results after export
+
+![Self-check results](images/03-self-check.png)
+
+Frames before and after each cut point
+
+![Cut points](images/04-cut-points.png)
 
 ## Plans with Grok (planned, not built yet)
 
