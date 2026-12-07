@@ -70,4 +70,4 @@ Frames before and after each cut point
 
 1. Make the meaning-layer writer swappable, have Grok (via the xAI API) propose caption text and emphasized words, and compare them with the current writer. The tool currently calls no external API, so whether to add one is still open.
 2. Show frames of the exported MP4 to Grok's image understanding, and have it point out captions that overflow, captions covering faces, and differences from a reference style. This is a second pair of eyes after the automatic checks; a person makes the final call.
-3. Suggest opening lines (hooks) based on what people are talking about on X. [Unverified: I have not checked how far Grok can do this.]
+3. Suggest several opening lines (hooks) for the short's topic, written in the creator's voice. A person picks one or writes their own.
